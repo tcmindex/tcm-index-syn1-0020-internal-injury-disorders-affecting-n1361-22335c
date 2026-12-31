@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0020_内伤杂病__累及肺_N1361",
+  "domain": "Syndrome",
+  "sample_size_N": 1361,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "内伤杂病累及肺1361例证候辨治规律横向统计综述与配伍解析",
+      "seo_description": "基于1361例内伤杂病累及肺证候数据，神疲乏力少气懒言占5.6%、口干咽燥占4.6%居首；沙参麦冬汤(7.1%)、清营汤(6.8%)为核心方；麦冬使用率39.3%、黄芩32.9%领先；足三里针灸应用达86.6%。气阴两虚证转归占9.6%，痰热壅肺兼夹占11.2%，为科研与临床提供循证依据。",
+      "seo_keywords": [
+        "内伤杂病累及肺",
+        "证候辨治规律",
+        "计量学统计综述",
+        "沙参麦冬汤",
+        "气阴两虚证",
+        "麦冬黄芩配伍",
+        "足三里针灸",
+        "中医证候演化网络"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的内伤杂病—累及肺类1361个证候辨治规律横向统计综述",
+      "summary": "本研究纳入内伤杂病累及肺类证候样本1361例，运用证候演化网络与计量学方法开展横向统计综述。核心症状以神疲乏力少气懒言(5.6%)、口干咽燥渴喜冷饮(4.6%)为主，提示气阴两伤、燥热内蕴病机。方剂以沙参麦冬汤(7.1%)、清营汤(6.8%)、黄连温胆汤(6.5%)高频出现；药材麦冬(39.3%)、黄芩(32.9%)、陈皮(31.7%)构成核心配伍。证候转归以气阴两虚证(9.6%)居首，兼夹证中痰热壅肺证(11.2%)、阴虚火旺证(8.2%)显著。针灸取穴足三里(86.6%)、中脘(60.0%)应用广泛，揭示肺病从脾论治、清养结合的辨治特征。",
+      "methodology_note": "采用病证大类×累及脏腑多维正交分组，对1361例证候样本进行症状、方剂、药材、转归、兼夹证及腧穴六维频次计量。运用证候演化网络建模，结合频次占比与关联规则挖掘，量化辨治规律并识别核心配伍与传变路径。"
+    },
+    "zh-TW": {
+      "seo_title": "內傷雜病累及肺1361例證候辨治規律橫向統計綜述與配伍解析",
+      "seo_description": "基於1361例內傷雜病累及肺證候資料，神疲乏力少氣懶言佔5.6%、口乾咽燥佔4.6%居首；沙參麥冬湯(7.1%)、清營湯(6.8%)為核心方；麥冬使用率39.3%、黃芩32.9%領先；足三里針灸應用達86.6%。氣陰兩虛證轉歸佔9.6%，痰熱壅肺兼夾佔11.2%，為科研與臨床提供循證依據。",
+      "seo_keywords": [
+        "內傷雜病累及肺",
+        "證候辨治規律",
+        "計量學統計綜述",
+        "沙參麥冬湯",
+        "氣陰兩虛證",
+        "麥冬黃芩配伍",
+        "足三里針灸",
+        "中醫證候演化網路"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的內傷雜病—累及肺類1361個證候辨治規律橫向統計綜述",
+      "summary": "本研究納入內傷雜病累及肺類證候樣本1361例，運用證候演化網路與計量學方法開展橫向統計綜述。核心症狀以神疲乏力少氣懶言(5.6%)、口乾咽燥渴喜冷飲(4.6%)為主，提示氣陰兩傷、燥熱內蘊病機。方劑以沙參麥冬湯(7.1%)、清營湯(6.8%)、黃連溫膽湯(6.5%)高頻出現；藥材麥冬(39.3%)、黃芩(32.9%)、陳皮(31.7%)構成核心配伍。證候轉歸以氣陰兩虛證(9.6%)居首，兼夾證中痰熱壅肺證(11.2%)、陰虛火旺證(8.2%)顯著。針灸取穴足三里(86.6%)、中脘(60.0%)應用廣泛，揭示肺病從脾論治、清養結合的辨治特徵。",
+      "methodology_note": "採用病證大類×累及臟腑多維正交分組，對1361例證候樣本進行症狀、方劑、藥材、轉歸、兼夾證及腧穴六維頻次計量。運用證候演化網路建模，結合頻次佔比與關聯規則挖掘，量化辨治規律並識別核心配伍與傳變路徑。"
+    },
+    "en": {
+      "seo_title": "Internal Injury Disorders Affecting the Lung: Statistical Review of 1361 Syndromes and Formula Patterns",
+      "seo_description": "Cross-sectional analysis of 1361 lung-involved internal injury syndromes: fatigue with shortness of breath (5.6%) and dry mouth/throat (4.6%) dominate; Sha Shen Mai Dong Tang (7.1%) and Qing Ying Tang (6.8%) lead formulas; Mai Dong (39.3%) and Huang Qin (32.9%) top herbs; Zusanli acupuncture reaches 86.6%. Qi-Yin deficiency transformation accounts for 9.6%.",
+      "seo_keywords": [
+        "internal injury disorders lung",
+        "TCM syndrome statistical review",
+        "syndrome evolution network",
+        "Sha Shen Mai Dong Tang",
+        "qi-yin deficiency",
+        "Mai Dong Huang Qin pairing",
+        "Zusanli acupuncture",
+        "pattern differentiation quantitative"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of Pattern Differentiation and Treatment Rules in 1361 Lung-Involved Internal Injury Syndromes Based on TCM Syndrome Evolution Network and Econometrics",
+      "summary": "This study enrolled 1361 syndrome samples of internal injury disorders involving the lung, applying syndrome evolution network modeling and econometric methods for cross-sectional statistical review. Core symptoms were dominated by fatigue with shortness of breath (5.6%) and dry mouth/throat with preference for cold drinks (4.6%), indicating qi-yin depletion with internal dry-heat. High-frequency formulas included Sha Shen Mai Dong Tang (7.1%), Qing Ying Tang (6.8%), and Huang Lian Wen Dan Tang (6.5%). Herbs Mai Dong (39.3%), Huang Qin (32.9%), and Chen Pi (31.7%) formed the core pairing. Syndrome transformation was led by qi-yin deficiency (9.6%), with phlegm-heat obstructing the lung (11.2%) and yin deficiency with hyperactive fire (8.2%) as prominent concurrent patterns. Acupoints Zusanli (86.6%) and Zhongwan (60.0%) were widely applied, revealing a lung-spleen co-treatment approach integrating clearing and nourishing strategies.",
+      "methodology_note": "A multi-dimensional orthogonal grouping by disease category and affected organ was applied to 1361 samples across six dimensions: symptoms, formulas, herbs, transformation, concurrent syndromes, and acupoints. Syndrome evolution network modeling combined frequency analysis and association rule mining to quantify treatment rules and identify core pairings and transmission pathways."
+    },
+    "ja": {
+      "seo_title": "内傷雑病の肺累及1361例証候弁治規律の横断統計レビューと配合解析",
+      "seo_description": "内傷雑病で肺に累及する1361例の証候データに基づく分析。神疲乏力・少気懶言が5.6%、口乾咽燥が4.6%で上位。沙参麦冬湯(7.1%)、清営湯(6.8%)が核心方剤。麦冬使用率39.3%、黄苓32.9%が首位。足三里の鍼灸適用は86.6%に達する。気陰両虚証への転帰が9.6%、痰熱壅肺証の兼夾が11.2%で、科研と臨床にエビデンスを提供。",
+      "seo_keywords": [
+        "内傷雑病 肺累及",
+        "証候弁治規律",
+        "計量学統計レビュー",
+        "沙参麦冬湯",
+        "気陰両虚証",
+        "麦冬黄苓配合",
+        "足三里鍼灸",
+        "中医証候進化ネットワーク"
+      ],
+      "paper_title": "中医証候進化ネットワークと計量学に基づく内傷雑病—肺累及類1361証候の弁治規律に関する横断統計レビュー",
+      "summary": "本研究は内傷雑病で肺に累及する証候サンプル1361例を対象とし、証候進化ネットワークと計量学手法を用いて横断統計レビューを実施した。核心症状は神疲乏力・少気懶言(5.6%)、口乾咽燥・渇喜冷飲(4.6%)が主で、気陰両傷と燥熱内蘊の病機を示す。方剤は沙参麦冬湯(7.1%)、清営湯(6.8%)、黄連温胆湯(6.5%)が高頻度。薬材は麦冬(39.3%)、黄苓(32.9%)、陳皮(31.7%)が核心配合を構成。証候転帰は気陰両虚証(9.6%)が首位で、兼夾証では痰熱壅肺証(11.2%)、陰虚火旺証(8.2%)が顕著。鍼灸は足三里(86.6%)、中脘(60.0%)の応用が広く、肺病を脾から論治し清養を結合する弁治特徴を明らかにした。",
+      "methodology_note": "病証大類×累及臓腑の多次元直交グループ化を採用し、1361例の証候サンプルを症状・方剤・薬材・転帰・兼夾証・腧穴の6次元で頻度計量。証候進化ネットワークモデリングに頻度占比と関連規則マイニングを組み合わせ、弁治規律を定量化し核心配合と伝変経路を同定した。"
+    },
+    "fr": {
+      "seo_title": "Troubles internes atteignant le Poumon : revue statistique de 1361 syndromes et associations médicinales",
+      "seo_description": "Analyse transversale de 1361 syndromes de troubles internes avec atteinte pulmonaire : fatigue avec souffle court (5,6 %) et bouche/gorge sèches (4,6 %) dominent ; Sha Shen Mai Dong Tang (7,1 %) et Qing Ying Tang (6,8 %) mènent les formules ; Mai Dong (39,3 %) et Huang Qin (32,9 %) en tête des plantes ; acupuncturé Zusanli atteint 86,6 %. Le déficit Qi-Yin représente 9,6 % des transitions.",
+      "seo_keywords": [
+        "troubles internes atteinte poumon",
+        "revue statistique syndromes MTC",
+        "réseau évolution syndromes",
+        "Sha Shen Mai Dong Tang",
+        "déficit Qi-Yin",
+        "association Mai Dong Huang Qin",
+        "acupuncture Zusanli",
+        "différenciation quantitative"
+      ],
+      "paper_title": "Revue statistique transversale des règles de différenciation et de traitement de 1361 syndromes de troubles internes atteignant le Poumon, fondée sur le réseau d'évolution des syndromes et l'économétrie en MTC",
+      "summary": "Cette étude a inclus 1361 échantillons de syndromes de troubles internes atteignant le Poumon, en appliquant la modélisation par réseau d'évolution des syndromes et des méthodes économétriques pour une revue statistique transversale. Les symptômes centraux étaient dominés par la fatigue avec souffle court (5,6 %) et la sécheresse buccale/pharyngée avec soif de boissons froides (4,6 %), indiquant un épuisement Qi-Yin avec chaleur-sécheresse interne. Les formules à haute fréquence comprenaient Sha Shen Mai Dong Tang (7,1 %), Qing Ying Tang (6,8 %) et Huang Lian Wen Dan Tang (6,5 %). Les plantes Mai Dong (39,3 %), Huang Qin (32,9 %) et Chen Pi (31,7 %) constituaient l'association centrale. La transformation syndromique était menée par le déficit Qi-Yin (9,6 %), avec les glaires-chaleur obstruant le Poumon (11,2 %) et le déficit Yin avec feu hyperactif (8,2 %) comme tableaux concomitants marqués. Les points Zusanli (86,6 %) et Zhongwan (60,0 %) étaient largement appliqués, révélant une approche de co-traitement Poumon-Rate intégrant stratégies de clarification et de nutrition.",
+      "methodology_note": "Un regroupement orthogonal multidimensionnel par catégorie de maladie et organe atteint a été appliqué à 1361 échantillons selon six dimensions : symptômes, formules, plantes, transformation, syndromes concomitants et points d'acupuncture. La modélisation par réseau d'évolution des syndromes a combiné analyse de fréquence et extraction de règles d'association pour quantifier les règles de traitement et identifier les associations centrales et les voies de transmission."
+    },
+    "es": {
+      "seo_title": "Trastornos internos con afectación pulmonar: revisión estadística de 1361 síndromes y patrones de fórmulas",
+      "seo_description": "Análisis transversal de 1361 síndromes de trastornos internos con afectación pulmonar: fatiga con disnea (5,6 %) y boca/garganta secas (4,6 %) dominan; Sha Shen Mai Dong Tang (7,1 %) y Qing Ying Tang (6,8 %) lideran fórmulas; Mai Dong (39,3 %) y Huang Qin (32,9 %) encabezan hierbas; acupuntura en Zusanli alcanza 86,6 %. El déficit Qi-Yin representa el 9,6 % de las transiciones.",
+      "seo_keywords": [
+        "trastornos internos afectación pulmonar",
+        "revisión estadística síndromes MTC",
+        "red evolución síndromes",
+        "Sha Shen Mai Dong Tang",
+        "déficit Qi-Yin",
+        "combinación Mai Dong Huang Qin",
+        "acupuntura Zusanli",
+        "diferenciación cuantitativa"
+      ],
+      "paper_title": "Revisión estadística transversal de las reglas de diferenciación y tratamiento de 1361 síndromes de trastornos internos con afectación pulmonar, basada en la red de evolución de síndromes y la econometría en MTC",
+      "summary": "Este estudio incluyó 1361 muestras de síndromes de trastornos internos con afectación pulmonar, aplicando modelización de red de evolución de síndromes y métodos econométricos para una revisión estadística transversal. Los síntomas centrales estuvieron dominados por fatiga con disnea (5,6 %) y sequedad bucal/faríngea con preferencia por bebidas frías (4,6 %), indicando agotamiento Qi-Yin con calor-sequedad interno. Las fórmulas de alta frecuencia incluyeron Sha Shen Mai Dong Tang (7,1 %), Qing Ying Tang (6,8 %) y Huang Lian Wen Dan Tang (6,5 %). Las hierbas Mai Dong (39,3 %), Huang Qin (32,9 %) y Chen Pi (31,7 %) constituyeron la combinación central. La transformación sindrómica fue liderada por el déficit Qi-Yin (9,6 %), con flema-calor obstruyendo el Pulmón (11,2 %) y déficit Yin con fuego hiperactivo (8,2 %) como patrones concomitantes destacados. Los puntos Zusanli (86,6 %) y Zhongwan (60,0 %) fueron ampliamente aplicados, revelando un enfoque de cotratamiento Pulmón-Bazo que integra estrategias de limpieza y nutrición.",
+      "methodology_note": "Se aplicó una agrupación ortogonal multidimensional por categoría de enfermedad y órgano afectado a 1361 muestras en seis dimensiones: síntomas, fórmulas, hierbas, transformación, síndromes concomitantes y puntos de acupuntura. La modelización de red de evolución de síndromes combinó análisis de frecuencia y minería de reglas de asociación para cuantificar las reglas de tratamiento e identificar combinaciones centrales y vías de transmisión."
+    }
+  }
+}
